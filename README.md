@@ -1,12 +1,15 @@
-# React + Vite
+#PhoneBook is a refactored contacts manager built with React + Vite. 
+The codebase was modernized around functional components and hooks, with clear state logic, reusable UI parts, and built-in validation/duplicate-prevention—resulting in a faster, cleaner, and more maintainable app with an accessible UI. 
+GitHub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##Tech stack: 
+React, Vite (HMR), ESLint. (Repo template currently uses the standard React + Vite setup with ESLint.) 
+GitHub
 
-Currently, two official plugins are available:
+###Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add/remove contacts with instant filtering
 
-## Expanding the ESLint configuration
+Form validation and duplicate-contact protection
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Modular, reusable components and tidy file structure
